@@ -9,7 +9,7 @@
 
 ## 👋 Sobre mim
 
-Desenvolvo aplicativos desktop, web e mobile com JavaScript, React e Electron.
+Desenvolvo aplicativos desktop, web e mobile com JavaScript, React e Electron, e plugins de áudio em C++.
 
 ## 🚀 Projetos em destaque
 
@@ -18,6 +18,14 @@ Desenvolvo aplicativos desktop, web e mobile com JavaScript, React e Electron.
 Assistente de IA para Windows que roda 100% no seu PC, com chat, modo voz e um mascote robô.
 
 <a href="https://github.com/2Kinput/jarvis-desktop"><img src="https://raw.githubusercontent.com/2Kinput/jarvis-desktop/main/docs/modo-voz.png" alt="Modo voz do Jarvis Desktop" width="100%"></a>
+
+### 🎙️ [AURA Vocal](https://aura-vocal-weld.vercel.app)
+
+Processador vocal que trata a voz inteira com um único knob. Tem afinação automática, assistente de mixagem e comandos de texto em português. Funciona como plugin VST3, programa para Windows e [versão web](https://aura-vocal-weld.vercel.app). Feito em C++ com JUCE.
+
+<a href="https://aura-vocal-weld.vercel.app"><img src="./assets/aura-vocal.png" alt="Tela do AURA Vocal" width="100%"></a>
+
+### 📂 Outros projetos
 
 | Projeto | O que é | Tecnologias |
 | --- | --- | --- |
@@ -30,6 +38,7 @@ Assistente de IA para Windows que roda 100% no seu PC, com chat, modo voz e um m
 ## 🛠️ Tecnologias
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
